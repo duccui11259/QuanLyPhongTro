@@ -1,3 +1,8 @@
+### tạo môi trường ảo
+python -m venv .venv
+### kích hoạt môi trường ảo
+.venv\Scripts\activate.bat
+
 ### cài đặt các thư viện
 
 pip install -r requirements.txt
